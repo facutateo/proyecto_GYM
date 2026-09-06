@@ -31,15 +31,13 @@ namespace Proyecto_Gimnasio
         {
             int fa = 0;
             BE.Socio socio = new BE.Socio();
-
-            socio.IDSocio = int.Parse(txtID.Text);
             socio.Nombre = txtNombre.Text;
             socio.Apellido = txtApellido.Text;
             socio.Genero = txtGenero.Text;
             socio.Edad = int.Parse(txtEdad.Text);
-            socio.DNI = txtDNI.Text;
-            socio.Celular = txtCelular.Text;
-            socio.FechaAlta = DateTime.Parse(txtFechaAlta.Text); 
+            socio.DNI = mtxtDNI.Text;
+            socio.Celular = mtxtCelular.Text;
+            socio.FechaAlta = DateTime.Today;
             socio.Estado = cmbEstado.Text; 
             try
             {
