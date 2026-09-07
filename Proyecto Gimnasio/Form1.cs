@@ -38,7 +38,7 @@ namespace Proyecto_Gimnasio
             socio.DNI = mtxtDNI.Text;
             socio.Celular = mtxtCelular.Text;
             socio.FechaAlta = DateTime.Today;
-            socio.Estado = cmbEstado.Text; 
+            socio.Estado = true; 
             try
             {
                 socio.Mail = new MailAddress(txtMail.Text);
