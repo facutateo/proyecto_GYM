@@ -74,9 +74,9 @@ namespace BE
 			set { fechaAlta = value; }
 		}
 
-		private string estado;
+		private bool estado;
 
-		public string Estado
+		public bool Estado
 		{
 			get { return estado; }
 			set { estado = value; }

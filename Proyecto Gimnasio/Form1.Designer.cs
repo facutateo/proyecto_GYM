@@ -41,8 +41,6 @@
             this.btnAltaSocio = new System.Windows.Forms.Button();
             this.txtMail = new System.Windows.Forms.TextBox();
             this.label8 = new System.Windows.Forms.Label();
-            this.label10 = new System.Windows.Forms.Label();
-            this.cmbEstado = new System.Windows.Forms.ComboBox();
             this.btnBajaSocio = new System.Windows.Forms.Button();
             this.mtxtCelular = new System.Windows.Forms.MaskedTextBox();
             this.txtID = new System.Windows.Forms.TextBox();
@@ -158,27 +156,6 @@
             this.label8.TabIndex = 15;
             this.label8.Text = "Mail";
             // 
-            // label10
-            // 
-            this.label10.AutoSize = true;
-            this.label10.Location = new System.Drawing.Point(28, 251);
-            this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(40, 13);
-            this.label10.TabIndex = 19;
-            this.label10.Text = "Estado";
-            // 
-            // cmbEstado
-            // 
-            this.cmbEstado.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbEstado.FormattingEnabled = true;
-            this.cmbEstado.Items.AddRange(new object[] {
-            "Activo",
-            "Inactivo"});
-            this.cmbEstado.Location = new System.Drawing.Point(98, 251);
-            this.cmbEstado.Name = "cmbEstado";
-            this.cmbEstado.Size = new System.Drawing.Size(121, 21);
-            this.cmbEstado.TabIndex = 21;
-            // 
             // btnBajaSocio
             // 
             this.btnBajaSocio.Location = new System.Drawing.Point(453, 107);
@@ -232,8 +209,6 @@
             this.Controls.Add(this.txtID);
             this.Controls.Add(this.mtxtCelular);
             this.Controls.Add(this.btnBajaSocio);
-            this.Controls.Add(this.cmbEstado);
-            this.Controls.Add(this.label10);
             this.Controls.Add(this.txtMail);
             this.Controls.Add(this.label8);
             this.Controls.Add(this.btnAltaSocio);
@@ -269,8 +244,6 @@
         private System.Windows.Forms.Button btnAltaSocio;
         private System.Windows.Forms.TextBox txtMail;
         private System.Windows.Forms.Label label8;
-        private System.Windows.Forms.Label label10;
-        private System.Windows.Forms.ComboBox cmbEstado;
         private System.Windows.Forms.Button btnBajaSocio;
         private System.Windows.Forms.MaskedTextBox mtxtCelular;
         private System.Windows.Forms.TextBox txtID;
