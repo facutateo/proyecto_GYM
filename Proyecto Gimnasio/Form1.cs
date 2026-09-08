@@ -66,7 +66,7 @@ namespace Proyecto_Gimnasio
         {
             int fa = 0;
             BE.Socio socio = new BE.Socio();
-            socio.IDSocio = int.Parse(txtID.Text);
+            socio.IdSocio = int.Parse(txtID.Text);
             fa = gestorSocio.BajaSocio(socio);
             if (fa == 1)
             {

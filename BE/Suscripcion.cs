@@ -49,7 +49,7 @@ namespace BE
 
 		private string modalidadPago;
 
-		public string ModadlidadPago
+		public string ModalidadPago
 		{
 			get { return modalidadPago; }
 			set { modalidadPago = value; }
