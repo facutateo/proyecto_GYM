@@ -35,9 +35,11 @@ namespace DAL
         {
             int FA = 0;
             SqlParameter[] parametros = new SqlParameter[1];
-            parametros[0] = new SqlParameter("@idSocio", socio.IDSocio);
+            parametros[0] = new SqlParameter("@idSocio", socio.IdSocio);
             FA = acceso.Escribir("BajaSocio", parametros);
             return FA;
         }
+        
+
     }
 }

@@ -11,7 +11,7 @@ namespace BE
     {
 		private int idSocio;
 
-		public int IDSocio
+		public int IdSocio
 		{
 			get { return idSocio; }
 			set { idSocio = value; }
