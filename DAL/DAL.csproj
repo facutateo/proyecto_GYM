@@ -44,6 +44,7 @@
     <Compile Include="Accesos.cs" />
     <Compile Include="MP_Servicios.cs" />
     <Compile Include="MP_Socios.cs" />
+    <Compile Include="MP_Suscripcion.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
