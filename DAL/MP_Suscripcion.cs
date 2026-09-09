@@ -65,7 +65,7 @@ namespace DAL
                 suscripcion.FechaInicio = (DateTime)fila["fechaInicio"];
                 suscripcion.FechaVencimiento = (DateTime)fila["fechaVencimiento"];
                 suscripcion.ModalidadPago = fila["modalidadPago"].ToString();
-                suscripcion.Estado = fila["estado"].ToString();
+                suscripcion.Estado = (bool)fila["estado"];
                 Lista.Add(suscripcion);
             }
             return Lista;
