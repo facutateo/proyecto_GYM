@@ -26,7 +26,7 @@ namespace DAL
             FA = acceso.Escribir("AltaSuscripcion", parametros);
             return FA;
         }
-
+        
         public int BajaSuscripcion(BE.Suscripcion suscripcion)
         {
             int FA = 0;
