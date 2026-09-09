@@ -16,7 +16,7 @@ namespace DAL
         public int AltaSuscripcion(BE.Suscripcion suscripcion)
         {
             int FA = 0;
-            SqlParameter[] parametros = new SqlParameter[5];
+            SqlParameter[] parametros = new SqlParameter[6];
             parametros[0] = new SqlParameter("@idSocio", suscripcion.IdSocio);
             parametros[1] = new SqlParameter("@idPlan", suscripcion.IdPlan);
             parametros[2] = new SqlParameter("@fechaInicio", suscripcion.FechaInicio);
@@ -39,7 +39,7 @@ namespace DAL
         public int ModificarSuscripcion(BE.Suscripcion suscripcion)
         {
             int FA = 0;
-            SqlParameter[] parametros = new SqlParameter[6];
+            SqlParameter[] parametros = new SqlParameter[7];
             parametros[0] = new SqlParameter("@idSuscripcion", suscripcion.IdSuscripcion);
             parametros[1] = new SqlParameter("@idSocio", suscripcion.IdSocio);
             parametros[2] = new SqlParameter("@idPlan", suscripcion.IdPlan);
