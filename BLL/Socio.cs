@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Net.Mail;
 using System.Reflection;
+using System.Runtime.InteropServices.WindowsRuntime;
 using System.Text;
 using System.Threading.Tasks;
 
@@ -16,6 +17,17 @@ namespace BLL
         public int AltaSocio(BE.Socio socio)
         {
             int fa = 0;
+            try
+            {
+                if (ma.ExisteDNI(socio.DNI))
+                {
+                    throw new Exception("Dni ya existente en la base de datos");
+                }
+            }
+            catch(Exception ex)
+            {
+                return 0;
+            }
             fa= ma.AltaSocio(socio);
             return fa;
         }
