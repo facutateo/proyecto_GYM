@@ -16,13 +16,7 @@ namespace BE
 			get { return idHorario; }
 			set { idHorario = value; }
 		}
-		private int idActividad;
-
-		public int IdActividad
-		{
-			get { return idActividad; }
-			set { idActividad = value; }
-		}
+		
 		private string diaSemana;
 
 		public string DiaSemana
