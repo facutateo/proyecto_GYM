@@ -119,6 +119,13 @@ namespace DAL
             return fa;
         }
         
+        public bool ExisteDNI(string dni)
+        {
+            SqlParameter[] parametros = new SqlParameter[1];
+            parametros[0] = new SqlParameter("@DNI", dni);
+            DataTable dt = acceso.Leer("ExisteDniSocio", parametros);
+            return Convert.ToBoolean(dt.Rows[0]["Existe"]);
+        }
 
     }
 }
