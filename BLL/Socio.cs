@@ -12,14 +12,13 @@ namespace BLL
 {
     public class Socio
     {
-        DAL.MP_Socios ma = new DAL.MP_Socios();
+        DAL.MP_Socios mp = new DAL.MP_Socios();
 
         public int AltaSocio(BE.Socio socio)
         {
-            int fa = 0;
             try
             {
-                if (ma.ExisteDNI(socio.DNI))
+                if (mp.ExisteDNI(socio.DNI))
                 {
                     throw new Exception("Dni ya existente en la base de datos");
                 }
@@ -28,15 +27,27 @@ namespace BLL
             {
                 return 0;
             }
-            fa= ma.AltaSocio(socio);
-            return fa;
+            return mp.AltaSocio(socio);
         }
 
-        public int BajaSocio(BE.Socio socio)
+        public int BajaSocio(string dni)
         {
-         
-            return ma.BajaSocio(socio);
+            return mp.BajaSocio(dni);
+        }
 
+        public BE.Socio BuscarSocio(string dni)
+        {
+            return mp.BuscarSocio(dni);
+        }
+
+        public int ModificarSocio(BE.Socio socio)
+        {
+            return mp.ModificarSocio(socio);
+        }
+
+        public bool ExisteDNI(string dni)
+        {
+            return mp.ExisteDNI(dni);
         }
     }
 }

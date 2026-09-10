@@ -46,16 +46,43 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Form1.cs">
+    <Compile Include="GUI_Inicial.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Form1.Designer.cs">
-      <DependentUpon>Form1.cs</DependentUpon>
+    <Compile Include="GUI_Inicial.Designer.cs">
+      <DependentUpon>GUI_Inicial.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI_SocioAlta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI_SocioAlta.Designer.cs">
+      <DependentUpon>GUI_SocioAlta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI_SocioBaja.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI_SocioBaja.Designer.cs">
+      <DependentUpon>GUI_SocioBaja.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI_SocioModificar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI_SocioModificar.Designer.cs">
+      <DependentUpon>GUI_SocioModificar.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <EmbeddedResource Include="Form1.resx">
-      <DependentUpon>Form1.cs</DependentUpon>
+    <EmbeddedResource Include="GUI_Inicial.resx">
+      <DependentUpon>GUI_Inicial.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI_SocioAlta.resx">
+      <DependentUpon>GUI_SocioAlta.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI_SocioBaja.resx">
+      <DependentUpon>GUI_SocioBaja.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI_SocioModificar.resx">
+      <DependentUpon>GUI_SocioModificar.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
