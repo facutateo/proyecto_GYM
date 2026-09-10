@@ -21,10 +21,11 @@ namespace BLL
             {
                 if (ma.ExisteDNI(socio.DNI))
                 {
-                    throw new Exception("Dni ya existente en la base de datos");
+                    Console.Write("El dni ya esta registrado");
+                    throw new Exception();
                 }
             }
-            catch(Exception ex)
+            catch(Exception)
             {
                 return 0;
             }
