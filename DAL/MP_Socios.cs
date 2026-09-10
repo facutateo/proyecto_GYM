@@ -34,11 +34,11 @@ namespace DAL
             
         }
 
-        public int BajaSocio(BE.Socio socio)
+        public int BajaSocio(string dni)
         {
             int FA = 0;
             SqlParameter[] parametros = new SqlParameter[1];
-            parametros[0] = new SqlParameter("@idSocio", socio.IdSocio);
+            parametros[0] = new SqlParameter("@DNI", dni);
             FA = acceso.Escribir("BajaSocio", parametros);
             return FA;
         }
@@ -84,7 +84,7 @@ namespace DAL
             return lista;
         }
 
-        public BE.Socio BuscarSocio(int dni)
+        public BE.Socio BuscarSocio(string dni)
         {
             SqlParameter[] parametros = new SqlParameter[1];
             parametros[0] = new SqlParameter("@DNI", dni);
