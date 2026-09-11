@@ -47,5 +47,12 @@ namespace Proyecto_Gimnasio
             socioModificar.MdiParent = this;
             socioModificar.Show();
         }
+
+        private void verListaDeSociosToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            GUI_SocioListar socioListar = new GUI_SocioListar();
+            socioListar.MdiParent = this;
+            socioListar.Show();
+        }
     }
 }

@@ -38,7 +38,11 @@ namespace BLL
 
         public BE.Socio BuscarSocio(string dni)
         {
-            return mp.BuscarSocio(dni);
+            if (mp.ExisteDNI(dni))
+            {
+                return mp.BuscarSocio(dni);
+            }
+            return new BE.Socio();
         }
 
         public int ModificarSocio(BE.Socio socio)
@@ -49,6 +53,11 @@ namespace BLL
         public bool ExisteDNI(string dni)
         {
             return mp.ExisteDNI(dni);
+        }
+
+        public List<BE.Socio> ListarSocio()
+        {
+            return mp.ListarSocios();
         }
     }
 }

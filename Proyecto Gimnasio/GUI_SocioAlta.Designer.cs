@@ -118,7 +118,6 @@
             // mtxtDni
             // 
             this.mtxtDni.Location = new System.Drawing.Point(199, 246);
-            this.mtxtDni.Mask = "00000000";
             this.mtxtDni.Name = "mtxtDni";
             this.mtxtDni.Size = new System.Drawing.Size(149, 20);
             this.mtxtDni.TabIndex = 8;

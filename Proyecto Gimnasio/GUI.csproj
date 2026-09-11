@@ -64,6 +64,12 @@
     <Compile Include="GUI_SocioBaja.Designer.cs">
       <DependentUpon>GUI_SocioBaja.cs</DependentUpon>
     </Compile>
+    <Compile Include="GUI_SocioListar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI_SocioListar.Designer.cs">
+      <DependentUpon>GUI_SocioListar.cs</DependentUpon>
+    </Compile>
     <Compile Include="GUI_SocioModificar.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -80,6 +86,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="GUI_SocioBaja.resx">
       <DependentUpon>GUI_SocioBaja.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI_SocioListar.resx">
+      <DependentUpon>GUI_SocioListar.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="GUI_SocioModificar.resx">
       <DependentUpon>GUI_SocioModificar.cs</DependentUpon>
