@@ -77,7 +77,7 @@
             // 
             // button1
             // 
-            this.button1.Location = new System.Drawing.Point(281, 358);
+            this.button1.Location = new System.Drawing.Point(220, 355);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(75, 23);
             this.button1.TabIndex = 29;
@@ -88,7 +88,7 @@
             // label7
             // 
             this.label7.AutoSize = true;
-            this.label7.Location = new System.Drawing.Point(298, 299);
+            this.label7.Location = new System.Drawing.Point(237, 296);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(26, 13);
             this.label7.TabIndex = 28;
@@ -96,7 +96,7 @@
             // 
             // txtMail
             // 
-            this.txtMail.Location = new System.Drawing.Point(237, 315);
+            this.txtMail.Location = new System.Drawing.Point(176, 312);
             this.txtMail.Name = "txtMail";
             this.txtMail.Size = new System.Drawing.Size(149, 20);
             this.txtMail.TabIndex = 27;
@@ -104,7 +104,7 @@
             // label6
             // 
             this.label6.AutoSize = true;
-            this.label6.Location = new System.Drawing.Point(292, 255);
+            this.label6.Location = new System.Drawing.Point(231, 252);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(39, 13);
             this.label6.TabIndex = 26;
@@ -112,7 +112,7 @@
             // 
             // mtxtCelular
             // 
-            this.mtxtCelular.Location = new System.Drawing.Point(237, 271);
+            this.mtxtCelular.Location = new System.Drawing.Point(176, 268);
             this.mtxtCelular.Mask = "0000000000";
             this.mtxtCelular.Name = "mtxtCelular";
             this.mtxtCelular.Size = new System.Drawing.Size(149, 20);
@@ -121,7 +121,7 @@
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(298, 211);
+            this.label5.Location = new System.Drawing.Point(237, 208);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(26, 13);
             this.label5.TabIndex = 24;
@@ -129,8 +129,7 @@
             // 
             // mtxtDni
             // 
-            this.mtxtDni.Location = new System.Drawing.Point(237, 227);
-            this.mtxtDni.Mask = "00000000";
+            this.mtxtDni.Location = new System.Drawing.Point(176, 224);
             this.mtxtDni.Name = "mtxtDni";
             this.mtxtDni.Size = new System.Drawing.Size(149, 20);
             this.mtxtDni.TabIndex = 23;
@@ -138,7 +137,7 @@
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(295, 165);
+            this.label4.Location = new System.Drawing.Point(234, 162);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(32, 13);
             this.label4.TabIndex = 22;
@@ -146,7 +145,7 @@
             // 
             // numEdad
             // 
-            this.numEdad.Location = new System.Drawing.Point(237, 180);
+            this.numEdad.Location = new System.Drawing.Point(176, 177);
             this.numEdad.Name = "numEdad";
             this.numEdad.Size = new System.Drawing.Size(149, 20);
             this.numEdad.TabIndex = 21;
@@ -154,7 +153,7 @@
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(290, 125);
+            this.label3.Location = new System.Drawing.Point(229, 122);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(42, 13);
             this.label3.TabIndex = 20;
@@ -167,14 +166,14 @@
             "Masculino",
             "Femenino",
             "Otro"});
-            this.cmbGenero.Location = new System.Drawing.Point(237, 141);
+            this.cmbGenero.Location = new System.Drawing.Point(176, 138);
             this.cmbGenero.Name = "cmbGenero";
             this.cmbGenero.Size = new System.Drawing.Size(149, 21);
             this.cmbGenero.TabIndex = 19;
             // 
             // txtApellido
             // 
-            this.txtApellido.Location = new System.Drawing.Point(237, 97);
+            this.txtApellido.Location = new System.Drawing.Point(176, 94);
             this.txtApellido.Name = "txtApellido";
             this.txtApellido.Size = new System.Drawing.Size(149, 20);
             this.txtApellido.TabIndex = 18;
@@ -182,7 +181,7 @@
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(289, 80);
+            this.label2.Location = new System.Drawing.Point(228, 77);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(44, 13);
             this.label2.TabIndex = 17;
@@ -190,7 +189,7 @@
             // 
             // txtNombre
             // 
-            this.txtNombre.Location = new System.Drawing.Point(237, 45);
+            this.txtNombre.Location = new System.Drawing.Point(176, 42);
             this.txtNombre.Name = "txtNombre";
             this.txtNombre.Size = new System.Drawing.Size(149, 20);
             this.txtNombre.TabIndex = 16;
@@ -198,7 +197,7 @@
             // label8
             // 
             this.label8.AutoSize = true;
-            this.label8.Location = new System.Drawing.Point(289, 28);
+            this.label8.Location = new System.Drawing.Point(228, 25);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(44, 13);
             this.label8.TabIndex = 15;
@@ -208,7 +207,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(441, 450);
             this.Controls.Add(this.button1);
             this.Controls.Add(this.label7);
             this.Controls.Add(this.txtMail);

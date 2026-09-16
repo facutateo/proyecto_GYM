@@ -84,6 +84,7 @@
             this.verListaDeSociosToolStripMenuItem.Name = "verListaDeSociosToolStripMenuItem";
             this.verListaDeSociosToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.verListaDeSociosToolStripMenuItem.Text = "Ver lista de socios";
+            this.verListaDeSociosToolStripMenuItem.Click += new System.EventHandler(this.verListaDeSociosToolStripMenuItem_Click);
             // 
             // GUI_Inicial
             // 
