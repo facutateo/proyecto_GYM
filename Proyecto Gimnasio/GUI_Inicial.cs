@@ -56,9 +56,9 @@ namespace Proyecto_Gimnasio
 
         private void agregarActividadToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            // Acá podés abrir el formulario correspondiente, por ejemplo:
-            // GUI_ActividadAlta frm = new GUI_ActividadAlta();
-            // frm.ShowDialog();
+            GUI_ActividadAlta actividadAlta = new GUI_ActividadAlta();
+            actividadAlta.MdiParent = this;
+            actividadAlta.Show();
         }
     }
 }

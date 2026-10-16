@@ -40,7 +40,7 @@ namespace DAL
                 return fa;
 
             }
-            catch (Exception ex)
+            catch (Exception)
             {
 
                 throw;
@@ -72,7 +72,7 @@ namespace DAL
 
                 return dt;
             }
-            catch (Exception ex)
+            catch (Exception)
             {
 
                 throw;
