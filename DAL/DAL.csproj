@@ -42,6 +42,9 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Accesos.cs" />
+    <Compile Include="MP_Actividad.cs" />
+    <Compile Include="MP_Factura.cs" />
+    <Compile Include="MP_Plan.cs" />
     <Compile Include="MP_Servicios.cs" />
     <Compile Include="MP_Socios.cs" />
     <Compile Include="MP_Suscripcion.cs" />
