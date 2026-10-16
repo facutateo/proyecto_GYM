@@ -34,13 +34,16 @@
             this.darDeBajaSocioToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.modificarSocioToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.verListaDeSociosToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.actividadToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.agregarActividadToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip2.SuspendLayout();
             this.SuspendLayout();
             // 
             // menuStrip2
             // 
             this.menuStrip2.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.socioToolStripMenuItem});
+            this.socioToolStripMenuItem,
+            this.actividadToolStripMenuItem});
             this.menuStrip2.Location = new System.Drawing.Point(0, 0);
             this.menuStrip2.Name = "menuStrip2";
             this.menuStrip2.Size = new System.Drawing.Size(899, 24);
@@ -86,6 +89,21 @@
             this.verListaDeSociosToolStripMenuItem.Text = "Ver lista de socios";
             this.verListaDeSociosToolStripMenuItem.Click += new System.EventHandler(this.verListaDeSociosToolStripMenuItem_Click);
             // 
+            // actividadToolStripMenuItem
+            // 
+            this.actividadToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.agregarActividadToolStripMenuItem});
+            this.actividadToolStripMenuItem.Name = "actividadToolStripMenuItem";
+            this.actividadToolStripMenuItem.Size = new System.Drawing.Size(69, 20);
+            this.actividadToolStripMenuItem.Text = "Actividad";
+            // 
+            // agregarActividadToolStripMenuItem
+            // 
+            this.agregarActividadToolStripMenuItem.Name = "agregarActividadToolStripMenuItem";
+            this.agregarActividadToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.agregarActividadToolStripMenuItem.Text = "Agregar actividad";
+            this.agregarActividadToolStripMenuItem.Click += new System.EventHandler(this.agregarActividadToolStripMenuItem_Click);
+            // 
             // GUI_Inicial
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -111,6 +129,8 @@
         private System.Windows.Forms.ToolStripMenuItem darDeBajaSocioToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem modificarSocioToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem verListaDeSociosToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem actividadToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem agregarActividadToolStripMenuItem;
     }
 }
 
