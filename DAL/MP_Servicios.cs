@@ -11,7 +11,7 @@ namespace DAL
 
     public class MP_Servicios
     {
-        Accesos acceso = new Accesos();
+        Accesos acceso = Accesos.Instancia;
 
         public int AltaServicio(BE.Servicio servicio)
         {

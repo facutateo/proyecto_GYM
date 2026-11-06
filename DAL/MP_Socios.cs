@@ -12,7 +12,7 @@ namespace DAL
 {
     public class MP_Socios
     {
-        Accesos acceso = new Accesos();
+        Accesos acceso = Accesos.Instancia;
 
         public int AltaSocio(BE.Socio socio)
         {

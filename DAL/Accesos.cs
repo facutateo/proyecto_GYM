@@ -12,18 +12,38 @@ namespace DAL
 {
     public class Accesos
     {
-        SqlConnection cn = new SqlConnection();
+        SqlConnection cn;
         SqlCommand cmd;
+        private Accesos() 
+        {
+            cn = new SqlConnection(@"Server = TU_SERVIDOR; Database = Gimnasio; User Id = TU_USUARIO; Password = TU_CLAVE; TrustServerCertificate = True;");
+        }
+
+        private static Accesos instancia;
+
+        public static Accesos Instancia
+        {
+            get { if (instancia == null) 
+                { 
+                    instancia = new Accesos();
+                }
+                return instancia;
+            }
+        }
 
         public void Conectar() 
         {
-            cn.ConnectionString = @"Server = TU_SERVIDOR; Database = Gimnasio; User Id = TU_USUARIO; Password = TU_CLAVE; TrustServerCertificate = True;";
-            cn.Open();
+            if (cn.State != ConnectionState.Open)
+            {
+                cn.Open();
+            }
         }
         public void Desconectar() 
         {
-            cn.Close();
-            cn.Dispose();
+            if (cn.State != ConnectionState.Closed)
+            {
+                cn.Close();
+            }
         }
 
         public int Escribir(string query, SqlParameter[] parametros) 

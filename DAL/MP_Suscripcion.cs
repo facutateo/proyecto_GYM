@@ -12,7 +12,7 @@ namespace DAL
 {
     public class MP_Suscripcion
     {
-        Accesos acceso= new Accesos();
+        Accesos acceso= Accesos.Instancia;
         public int AltaSuscripcion(BE.Suscripcion suscripcion)
         {
             int FA = 0;
