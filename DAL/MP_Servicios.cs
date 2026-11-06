@@ -42,7 +42,7 @@ namespace DAL
         public List<BE.Servicio> ListarServicio()
         {
             List<BE.Servicio> lista = new List<BE.Servicio>();
-            DataTable dt = acceso.Leer("ListarServicio", null);
+            DataTable dt = acceso.Leer("select idServicio, nombre from Servicio", null, CommandType.Text);
 
             foreach (DataRow fila in dt.Rows)
             {

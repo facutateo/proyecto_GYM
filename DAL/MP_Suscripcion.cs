@@ -51,10 +51,12 @@ namespace DAL
             return FA;
         }
 
-        public List<BE.Suscripcion> ListarSuscripcion()
+        public List<BE.Suscripcion> ListarSuscripcion(int idSocio)
         {
             List<BE.Suscripcion> Lista = new List<BE.Suscripcion>();
-            DataTable dt = acceso.Leer("ListarSuscripcion", null);
+            SqlParameter[] parametros = new SqlParameter[1];
+            parametros[0] = new SqlParameter("@idSocio", idSocio);
+            DataTable dt = acceso.Leer("ListarSuscripcion", parametros,CommandType.StoredProcedure);
 
             foreach(DataRow fila in dt.Rows)
             {

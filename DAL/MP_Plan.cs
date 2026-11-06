@@ -42,7 +42,7 @@ namespace DAL
         public List<BE.Plan> ListaPlan()
         {
             List<BE.Plan> Lista = new List<BE.Plan>();
-            DataTable dt = acceso.Leer("ListarPlan", null);
+            DataTable dt = acceso.Leer("select idPlan, nombre, precioBase from [Plan]", null, CommandType.Text);
 
             foreach (DataRow fila in dt.Rows)
             {

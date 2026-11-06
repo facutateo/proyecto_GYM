@@ -76,7 +76,7 @@ namespace DAL
                 
         }
 
-        public DataTable Leer(string query, SqlParameter[] parametros)
+        public DataTable Leer(string query, SqlParameter[] parametros, CommandType tipo)
         {
             DataTable dt = new DataTable();
             try
@@ -84,7 +84,7 @@ namespace DAL
                 Conectar();
                 cmd = new SqlCommand();
                 cmd.Connection = cn;
-                cmd.CommandType = CommandType.StoredProcedure;
+                cmd.CommandType = tipo;
                 cmd.CommandText = query;
 
                 if (parametros != null)
