@@ -1,10 +1,12 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Data;
+using System.Data.Common;
+using System.Data.SqlClient;
+using System.Diagnostics;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using System.Data;
-using System.Data.SqlClient;
 
 namespace DAL
 {
@@ -26,30 +28,32 @@ namespace DAL
 
         public int Escribir(string query, SqlParameter[] parametros) 
         {
+            SqlTransaction transaction = null;
             try
             {
                 Conectar();
                 int fa = 0;
-                cmd =  new SqlCommand();
+                cmd = new SqlCommand();
                 cmd.Connection = cn;
+                cmd.Transaction = cn.BeginTransaction();
                 cmd.CommandType = CommandType.StoredProcedure;
                 cmd.CommandText = query;
-
                 cmd.Parameters.AddRange(parametros);
+                transaction = cmd.Transaction;
                 fa = cmd.ExecuteNonQuery();
+                transaction.Commit();
                 return fa;
-
             }
-            catch (Exception)
+            catch
             {
-
-                throw;
+                transaction?.Rollback();
+                return 0;
             }
             finally
             {
                 Desconectar();
             }
-
+                
         }
 
         public DataTable Leer(string query, SqlParameter[] parametros)
@@ -72,10 +76,10 @@ namespace DAL
 
                 return dt;
             }
-            catch (Exception)
+            catch
             {
-
-                throw;
+                dt.Clear();
+                return dt;
             }
             finally
             {
