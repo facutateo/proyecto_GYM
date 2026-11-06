@@ -38,6 +38,7 @@ namespace Proyecto_Gimnasio
             catch (Exception)
             {
                 MessageBox.Show("El mail ingresado no es valido.", "Error del sistema", MessageBoxButtons.AbortRetryIgnore, MessageBoxIcon.Error);
+                return;
             }
             fa = gestorSocio.AltaSocio(nuevo);
             if (fa == 0) { MessageBox.Show("Hubo un error al agregar el socio", "Error del sistema.", MessageBoxButtons.AbortRetryIgnore, MessageBoxIcon.Error); return; }
