@@ -10,7 +10,7 @@ namespace DAL
 {
     public class MP_Factura
     {
-        Accesos accesos = new Accesos();
+        Accesos accesos = Accesos.Instancia;
 
         public int AltaFactura(BE.Factura factura)
         {

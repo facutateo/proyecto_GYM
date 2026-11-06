@@ -10,7 +10,7 @@ namespace DAL
 {
     public class MP_Actividad
     {
-        Accesos acceso = new Accesos();
+        Accesos acceso = Accesos.Instancia;
         public int AltaActividad(BE.Actividad actividad)
         {
             int FA = 0;

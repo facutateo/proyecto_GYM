@@ -10,7 +10,7 @@ namespace DAL
 {
     public class MP_Plan
     {
-        Accesos acceso = new Accesos();
+        Accesos acceso = Accesos.Instancia;
 
         public int AltaPlan(BE.Plan plan)
         {
