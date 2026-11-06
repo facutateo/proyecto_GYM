@@ -24,9 +24,9 @@ namespace BLL
             return mp.ModificarSuscripcion(suscripcion);
         }
 
-        public List<BE.Suscripcion> ListarSuscripcion()
+        public List<BE.Suscripcion> ListarSuscripcion(int idSocio)
         {
-            return mp.ListarSuscripcion();
+            return mp.ListarSuscripcion(idSocio);
         }
     }
 }

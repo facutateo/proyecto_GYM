@@ -38,7 +38,7 @@ namespace DAL
         public List<BE.Actividad> ListarActividad()
         {
             List<BE.Actividad> Lista = new List<BE.Actividad>();
-            DataTable dt = acceso.Leer("ListarActividad", null);
+            DataTable dt = acceso.Leer("select idActividad, nombre from Actividad", null, CommandType.Text);
 
             foreach(DataRow fila in dt.Rows)
             {

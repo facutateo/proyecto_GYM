@@ -55,7 +55,7 @@ namespace DAL
             SqlParameter[] parametros = new SqlParameter[1];
             parametros[0] = new SqlParameter("@idSuscripcion", idSuscripcion);
 
-            DataTable dt = accesos.Leer("ListarFactura", parametros);
+            DataTable dt = accesos.Leer("ListarFactura", parametros,CommandType.StoredProcedure);
             foreach (DataRow fila in dt.Rows) 
             {
                 BE.Factura factura = new BE.Factura();
@@ -74,7 +74,7 @@ namespace DAL
             SqlParameter[] parametros = new SqlParameter[1];
             parametros[0] = new SqlParameter("@DNI", dni);
 
-            DataTable dt = accesos.Leer("ListarFacturasPorSocio", parametros);
+            DataTable dt = accesos.Leer("ListarFacturasPorSocio", parametros, CommandType.StoredProcedure);
 
             foreach(DataRow fila in dt.Rows)
             {

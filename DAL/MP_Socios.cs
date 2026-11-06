@@ -64,7 +64,7 @@ namespace DAL
         public List<BE.Socio> ListarSocios()
         {
             List<BE.Socio> lista = new List<BE.Socio>();
-            DataTable dt = acceso.Leer("ListarSocio", null);
+            DataTable dt = acceso.Leer("select idSocio,nombre,apellido,genero,edad,DNI,celular,mail,fechaAlta,estado from Socio", null,CommandType.Text);
 
             foreach (DataRow fila in dt.Rows)
             {
@@ -89,7 +89,7 @@ namespace DAL
             SqlParameter[] parametros = new SqlParameter[1];
             parametros[0] = new SqlParameter("@DNI", dni);
 
-            DataTable dt = acceso.Leer("BuscarSocio", parametros);
+            DataTable dt = acceso.Leer("BuscarSocio", parametros,CommandType.StoredProcedure);
             if (dt.Rows.Count == 0)
             {
                 return null;
@@ -123,7 +123,7 @@ namespace DAL
         {
             SqlParameter[] parametros = new SqlParameter[1];
             parametros[0] = new SqlParameter("@DNI", dni);
-            DataTable dt = acceso.Leer("ExisteDniSocio", parametros);
+            DataTable dt = acceso.Leer("ExisteDniSocio", parametros, CommandType.StoredProcedure);
             return Convert.ToBoolean(dt.Rows[0]["Existe"]);
         }
 
