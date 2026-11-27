@@ -34,6 +34,31 @@ namespace Proyecto_Gimnasio
                 nuevo.FechaAlta = DateTime.Today;
                 nuevo.Estado = true;
                 nuevo.Mail = new MailAddress(txtMail.Text);
+
+                if (gestorSocio.EstaDadoDeBaja(nuevo.DNI))
+                {
+                    // El DNI ya existe pero con baja lógica: se ofrece volver a darlo de alta
+                    DialogResult respuesta = MessageBox.Show(
+                        $"El socio con DNI {nuevo.DNI} está dado de baja.\n¿Desea darlo de alta nuevamente con los datos ingresados?\nSe conserva su historial de suscripciones, facturas e inscripciones.",
+                        "Socio dado de baja", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                    if (respuesta != DialogResult.Yes)
+                    {
+                        return;
+                    }
+                    fa = gestorSocio.ReactivarSocio(nuevo);
+                    if (fa == 0)
+                    {
+                        throw new Exception("Hubo un error al dar de alta nuevamente al socio");
+                    }
+                    MessageBox.Show("El socio fue dado de alta nuevamente.", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    this.Close();
+                    return;
+                }
+                if (gestorSocio.ExisteDNI(nuevo.DNI))
+                {
+                    throw new Exception("Ya existe un socio activo con ese DNI");
+                }
+
                 fa = gestorSocio.AltaSocio(nuevo);
                 if (fa == 0) 
                 { 
