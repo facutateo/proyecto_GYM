@@ -48,7 +48,7 @@ namespace DAL
             {
                 BE.Plan plan = new BE.Plan();
                 plan.IdPlan = Convert.ToInt32(fila["idPlan"]);
-                plan.Nombre = fila["idSocio"].ToString();
+                plan.Nombre = fila["nombre"].ToString();
                 plan.PrecioBase = (decimal)fila["precioBase"];
                 Lista.Add(plan);
             }

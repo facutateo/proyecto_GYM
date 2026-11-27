@@ -30,8 +30,9 @@ namespace DAL
         public int ModificarActividad(BE.Actividad actividad)
         {
             int FA = 0;
-            SqlParameter[] parametros=new SqlParameter[1];
+            SqlParameter[] parametros=new SqlParameter[2];
             parametros[0] = new SqlParameter("@idActividad",actividad.IdActividad);
+            parametros[1] = new SqlParameter("@nombre", actividad.Nombre);
             FA = acceso.Escribir("ModificarActividad", parametros);
             return FA;
         }

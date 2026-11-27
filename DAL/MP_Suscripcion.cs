@@ -62,7 +62,7 @@ namespace DAL
             {
                 BE.Suscripcion suscripcion = new BE.Suscripcion();
                 suscripcion.IdSuscripcion = Convert.ToInt32(fila["idSuscripcion"]);
-                suscripcion.IdSocio = Convert.ToInt32(fila["idSocio"]);
+                suscripcion.IdSocio = idSocio; // el SP ListarSuscripcion no devuelve idSocio
                 suscripcion.IdPlan = Convert.ToInt32(fila["idPlan"]);
                 suscripcion.FechaInicio = (DateTime)fila["fechaInicio"];
                 suscripcion.FechaVencimiento = (DateTime)fila["fechaVencimiento"];
