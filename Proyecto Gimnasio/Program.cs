@@ -16,7 +16,22 @@ namespace Proyecto_Gimnasio
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new GUI_Inicial());
+
+            // Se pide el login y, si el usuario cierra sesión desde el menú, se vuelve a pedir
+            while (true)
+            {
+                GUI_Login login = new GUI_Login();
+                if (login.ShowDialog() != DialogResult.OK)
+                {
+                    break;
+                }
+                GUI_Inicial inicial = new GUI_Inicial();
+                Application.Run(inicial);
+                if (!inicial.CerroSesion)
+                {
+                    break;
+                }
+            }
         }
     }
 }

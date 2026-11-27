@@ -19,7 +19,7 @@ namespace Proyecto_Gimnasio
             InitializeComponent();
         }
         BLL.Socio gestorSocio = new BLL.Socio();
-        private void button1_Click(object sender, EventArgs e)
+        private void btnAgregar_Click(object sender, EventArgs e)
         {
             int fa = 0;
             try

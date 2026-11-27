@@ -16,6 +16,10 @@ namespace Proyecto_Gimnasio
     {
 
         BLL.Socio gestorSocio = new BLL.Socio();
+        BLL.Sesion sesion = BLL.Sesion.Instancia;
+
+        // Lo lee Program para saber si tiene que volver a mostrar el login
+        public bool CerroSesion { get; private set; }
 
         public GUI_Inicial()
         {
@@ -25,6 +29,38 @@ namespace Proyecto_Gimnasio
         private void Form1_Load(object sender, EventArgs e)
         {
             this.WindowState = FormWindowState.Maximized;
+            lblSesion.Text = $"Usuario: {sesion.Usuario.NombreUsuario}   |   Rol: {sesion.Usuario.Rol.Nombre}";
+            AplicarPermisos();
+        }
+
+        // Muestra solo las opciones del menú para las que el rol del usuario tiene la patente
+        private void AplicarPermisos()
+        {
+            socioToolStripMenuItem.Visible = sesion.TienePermiso(Patentes.GestionSocios);
+
+            gestionarSuscripcionesToolStripMenuItem.Visible = sesion.TienePermiso(Patentes.GestionSuscripciones);
+            facturasYPagosToolStripMenuItem.Visible = sesion.TienePermiso(Patentes.GestionFacturas);
+            suscripcionToolStripMenuItem.Visible = gestionarSuscripcionesToolStripMenuItem.Visible || facturasYPagosToolStripMenuItem.Visible;
+
+            gestionarActividadesToolStripMenuItem.Visible = sesion.TienePermiso(Patentes.GestionActividades);
+            horariosYCronogramaToolStripMenuItem.Visible = sesion.TienePermiso(Patentes.GestionActividades);
+            inscripcionesAClasesToolStripMenuItem.Visible = sesion.TienePermiso(Patentes.GestionInscripciones);
+            actividadToolStripMenuItem.Visible = gestionarActividadesToolStripMenuItem.Visible || inscripcionesAClasesToolStripMenuItem.Visible;
+
+            gestionarPlanesToolStripMenuItem.Visible = sesion.TienePermiso(Patentes.GestionPlanes);
+            gestionarServiciosToolStripMenuItem.Visible = sesion.TienePermiso(Patentes.GestionServicios);
+            gestionarBeneficiosToolStripMenuItem.Visible = sesion.TienePermiso(Patentes.GestionBeneficios);
+            planToolStripMenuItem.Visible = gestionarPlanesToolStripMenuItem.Visible || gestionarServiciosToolStripMenuItem.Visible || gestionarBeneficiosToolStripMenuItem.Visible;
+
+            reportesToolStripMenuItem.Visible = sesion.TienePermiso(Patentes.VerReportes);
+
+            seguridadToolStripMenuItem.Visible = sesion.TienePermiso(Patentes.GestionUsuarios);
+        }
+
+        private void AbrirFormulario(Form formulario)
+        {
+            formulario.MdiParent = this;
+            formulario.Show();
         }
 
         private void agregarSocioToolStripMenuItem_Click(object sender, EventArgs e)
@@ -54,11 +90,74 @@ namespace Proyecto_Gimnasio
             socioListar.Show();
         }
 
-        private void agregarActividadToolStripMenuItem_Click(object sender, EventArgs e)
+        private void gestionarSuscripcionesToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            GUI_ActividadAlta actividadAlta = new GUI_ActividadAlta();
-            actividadAlta.MdiParent = this;
-            actividadAlta.Show();
+            AbrirFormulario(new GUI_Suscripcion());
+        }
+
+        private void facturasYPagosToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            AbrirFormulario(new GUI_Factura());
+        }
+
+        private void gestionarActividadesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            AbrirFormulario(new GUI_Actividad());
+        }
+
+        private void horariosYCronogramaToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            AbrirFormulario(new GUI_Horario());
+        }
+
+        private void inscripcionesAClasesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            AbrirFormulario(new GUI_Inscripcion());
+        }
+
+        private void gestionarPlanesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            AbrirFormulario(new GUI_Plan());
+        }
+
+        private void gestionarServiciosToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            AbrirFormulario(new GUI_Servicio());
+        }
+
+        private void gestionarBeneficiosToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            AbrirFormulario(new GUI_Beneficio());
+        }
+
+        private void verReportesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            AbrirFormulario(new GUI_Reportes());
+        }
+
+        private void gestionarUsuariosToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            AbrirFormulario(new GUI_Usuario());
+        }
+
+        private void rolesYPermisosToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            AbrirFormulario(new GUI_Permiso());
+        }
+
+        private void cerrarSesionToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            if (MessageBox.Show("¿Desea cerrar la sesión?", "Cerrar sesión", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
+            {
+                sesion.CerrarSesion();
+                CerroSesion = true;
+                this.Close();
+            }
+        }
+
+        private void salirToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            this.Close();
         }
     }
 }

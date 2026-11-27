@@ -17,7 +17,7 @@ namespace Proyecto_Gimnasio
             InitializeComponent();
         }
         BLL.Socio gestorSocio = new BLL.Socio();
-        private void button1_Click(object sender, EventArgs e)
+        private void btnBaja_Click(object sender, EventArgs e)
         {
             int fa = gestorSocio.BajaSocio(txtDni.Text);
             if(fa == 0) { MessageBox.Show("Hubo un error al dar de baja el socio", "Error del sistema.", MessageBoxButtons.AbortRetryIgnore, MessageBoxIcon.Error); return; }

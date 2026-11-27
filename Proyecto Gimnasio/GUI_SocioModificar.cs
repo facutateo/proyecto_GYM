@@ -52,7 +52,7 @@ namespace Proyecto_Gimnasio
             datos = GestorSocio.BuscarSocio(dnitraer);
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        private void btnModificar_Click(object sender, EventArgs e)
         {
             int fa = 0;
             try
