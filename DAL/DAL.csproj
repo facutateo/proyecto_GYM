@@ -42,6 +42,15 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Accesos.cs" />
+    <Compile Include="MP_Beneficio.cs" />
+    <Compile Include="MP_Horario.cs" />
+    <Compile Include="MP_HorarioActividad.cs" />
+    <Compile Include="MP_Inscripcion.cs" />
+    <Compile Include="MP_Permiso.cs" />
+    <Compile Include="MP_PlanBeneficio.cs" />
+    <Compile Include="MP_PlanServicio.cs" />
+    <Compile Include="MP_Reporte.cs" />
+    <Compile Include="MP_Usuario.cs" />
     <Compile Include="MP_Actividad.cs" />
     <Compile Include="MP_Factura.cs" />
     <Compile Include="MP_Plan.cs" />

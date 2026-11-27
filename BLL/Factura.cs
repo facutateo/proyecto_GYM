@@ -12,6 +12,7 @@ namespace BLL
         MP_Factura mp = new MP_Factura();
         public int AltaFactura(BE.Factura factura)
         {
+            ValidarFactura(factura);
             return mp.AltaFactura(factura);
         }
 
@@ -22,6 +23,7 @@ namespace BLL
 
         public int ModificarFactura(BE.Factura factura)
         {
+            ValidarFactura(factura);
             return mp.ModificarFactura(factura);
         }
 
@@ -33,6 +35,18 @@ namespace BLL
         public List<BE.Factura> ListarFacturaPorDni(string dni)
         {
             return mp.ListarFacturasPorDni(dni);
+        }
+
+        private void ValidarFactura(BE.Factura factura)
+        {
+            if (factura.IdSuscripcion <= 0)
+            {
+                throw new Exception("Debe seleccionar una suscripción");
+            }
+            if (factura.Monto <= 0)
+            {
+                throw new Exception("El monto debe ser mayor a 0");
+            }
         }
     }
 }

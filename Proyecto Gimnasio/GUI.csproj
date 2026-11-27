@@ -48,11 +48,77 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="GUI_ActividadAlta.cs">
+    <Compile Include="GUI_Actividad.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="GUI_ActividadAlta.Designer.cs">
-      <DependentUpon>GUI_ActividadAlta.cs</DependentUpon>
+    <Compile Include="GUI_Actividad.Designer.cs">
+      <DependentUpon>GUI_Actividad.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI_Beneficio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI_Beneficio.Designer.cs">
+      <DependentUpon>GUI_Beneficio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI_Factura.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI_Factura.Designer.cs">
+      <DependentUpon>GUI_Factura.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI_Horario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI_Horario.Designer.cs">
+      <DependentUpon>GUI_Horario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI_Inscripcion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI_Inscripcion.Designer.cs">
+      <DependentUpon>GUI_Inscripcion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI_Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI_Login.Designer.cs">
+      <DependentUpon>GUI_Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI_Permiso.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI_Permiso.Designer.cs">
+      <DependentUpon>GUI_Permiso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI_Plan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI_Plan.Designer.cs">
+      <DependentUpon>GUI_Plan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI_Reportes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI_Reportes.Designer.cs">
+      <DependentUpon>GUI_Reportes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI_Servicio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI_Servicio.Designer.cs">
+      <DependentUpon>GUI_Servicio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI_Suscripcion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI_Suscripcion.Designer.cs">
+      <DependentUpon>GUI_Suscripcion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI_Usuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI_Usuario.Designer.cs">
+      <DependentUpon>GUI_Usuario.cs</DependentUpon>
     </Compile>
     <Compile Include="GUI_Inicial.cs">
       <SubType>Form</SubType>
