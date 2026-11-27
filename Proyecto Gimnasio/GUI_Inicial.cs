@@ -36,21 +36,32 @@ namespace Proyecto_Gimnasio
         // Muestra solo las opciones del menú para las que el rol del usuario tiene la patente
         private void AplicarPermisos()
         {
-            socioToolStripMenuItem.Visible = sesion.TienePermiso(Patentes.GestionSocios);
+            // Se usan variables porque el getter de Visible de un ítem de submenú
+            // devuelve false mientras el desplegable está cerrado
+            bool socios = sesion.TienePermiso(Patentes.GestionSocios);
+            bool suscripciones = sesion.TienePermiso(Patentes.GestionSuscripciones);
+            bool facturas = sesion.TienePermiso(Patentes.GestionFacturas);
+            bool actividades = sesion.TienePermiso(Patentes.GestionActividades);
+            bool inscripciones = sesion.TienePermiso(Patentes.GestionInscripciones);
+            bool planes = sesion.TienePermiso(Patentes.GestionPlanes);
+            bool servicios = sesion.TienePermiso(Patentes.GestionServicios);
+            bool beneficios = sesion.TienePermiso(Patentes.GestionBeneficios);
 
-            gestionarSuscripcionesToolStripMenuItem.Visible = sesion.TienePermiso(Patentes.GestionSuscripciones);
-            facturasYPagosToolStripMenuItem.Visible = sesion.TienePermiso(Patentes.GestionFacturas);
-            suscripcionToolStripMenuItem.Visible = gestionarSuscripcionesToolStripMenuItem.Visible || facturasYPagosToolStripMenuItem.Visible;
+            socioToolStripMenuItem.Visible = socios;
 
-            gestionarActividadesToolStripMenuItem.Visible = sesion.TienePermiso(Patentes.GestionActividades);
-            horariosYCronogramaToolStripMenuItem.Visible = sesion.TienePermiso(Patentes.GestionActividades);
-            inscripcionesAClasesToolStripMenuItem.Visible = sesion.TienePermiso(Patentes.GestionInscripciones);
-            actividadToolStripMenuItem.Visible = gestionarActividadesToolStripMenuItem.Visible || inscripcionesAClasesToolStripMenuItem.Visible;
+            gestionarSuscripcionesToolStripMenuItem.Visible = suscripciones;
+            facturasYPagosToolStripMenuItem.Visible = facturas;
+            suscripcionToolStripMenuItem.Visible = suscripciones || facturas;
 
-            gestionarPlanesToolStripMenuItem.Visible = sesion.TienePermiso(Patentes.GestionPlanes);
-            gestionarServiciosToolStripMenuItem.Visible = sesion.TienePermiso(Patentes.GestionServicios);
-            gestionarBeneficiosToolStripMenuItem.Visible = sesion.TienePermiso(Patentes.GestionBeneficios);
-            planToolStripMenuItem.Visible = gestionarPlanesToolStripMenuItem.Visible || gestionarServiciosToolStripMenuItem.Visible || gestionarBeneficiosToolStripMenuItem.Visible;
+            gestionarActividadesToolStripMenuItem.Visible = actividades;
+            horariosYCronogramaToolStripMenuItem.Visible = actividades;
+            inscripcionesAClasesToolStripMenuItem.Visible = inscripciones;
+            actividadToolStripMenuItem.Visible = actividades || inscripciones;
+
+            gestionarPlanesToolStripMenuItem.Visible = planes;
+            gestionarServiciosToolStripMenuItem.Visible = servicios;
+            gestionarBeneficiosToolStripMenuItem.Visible = beneficios;
+            planToolStripMenuItem.Visible = planes || servicios || beneficios;
 
             reportesToolStripMenuItem.Visible = sesion.TienePermiso(Patentes.VerReportes);
 
