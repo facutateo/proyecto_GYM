@@ -12,6 +12,7 @@ namespace BLL
         MP_Plan mp = new MP_Plan();
         public int AltaPlan(BE.Plan plan)
         {
+            ValidarPlan(plan);
             return mp.AltaPlan(plan);
         }
 
@@ -22,12 +23,25 @@ namespace BLL
 
         public int ModificarPlan(BE.Plan plan)
         {
+            ValidarPlan(plan);
             return mp.ModificarPlan(plan);
         }
 
         public List<BE.Plan> ListarPlan()
         {
             return mp.ListaPlan();
+        }
+
+        private void ValidarPlan(BE.Plan plan)
+        {
+            if (string.IsNullOrWhiteSpace(plan.Nombre))
+            {
+                throw new Exception("Debe ingresar el nombre del plan");
+            }
+            if (plan.PrecioBase <= 0)
+            {
+                throw new Exception("El precio base debe ser mayor a 0");
+            }
         }
     }
 }

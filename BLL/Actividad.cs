@@ -13,6 +13,7 @@ namespace BLL
 
         public int AltaActvidad(BE.Actividad actividad)
         {
+            ValidarActividad(actividad);
             return mp.AltaActividad(actividad);
         }
 
@@ -23,12 +24,21 @@ namespace BLL
 
         public int ModificarActividad(BE.Actividad actividad)
         {
+            ValidarActividad(actividad);
             return mp.ModificarActividad(actividad);
         }
 
         public List<BE.Actividad> ListarActividad()
         {
             return mp.ListarActividad();
+        }
+
+        private void ValidarActividad(BE.Actividad actividad)
+        {
+            if (string.IsNullOrWhiteSpace(actividad.Nombre))
+            {
+                throw new Exception("Debe ingresar el nombre de la actividad");
+            }
         }
     }
 }

@@ -42,6 +42,17 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Actividad.cs" />
+    <Compile Include="Beneficio.cs" />
+    <Compile Include="Encriptacion.cs" />
+    <Compile Include="Horario.cs" />
+    <Compile Include="HorarioActividad.cs" />
+    <Compile Include="Inscripcion.cs" />
+    <Compile Include="PlanBeneficio.cs" />
+    <Compile Include="PlanServicio.cs" />
+    <Compile Include="Permiso.cs" />
+    <Compile Include="Reporte.cs" />
+    <Compile Include="Sesion.cs" />
+    <Compile Include="Usuario.cs" />
     <Compile Include="Factura.cs" />
     <Compile Include="Plan.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
