@@ -1,6 +1,16 @@
 # Sistema de gestión de gimnasio
 
-Aplicación de escritorio en C# (.NET Framework 4.7.2, Windows Forms) y SQL Server para administrar socios, cobros y actividades. Proyecto en equipo, en desarrollo.
+Aplicación de escritorio para administrar socios, cobros y actividades de un gimnasio. La hacemos en equipo y está en desarrollo.
+
+Está hecha en C# (.NET Framework 4.7.2, Windows Forms) con SQL Server.
+
+## Qué hace
+
+- Alta, baja y modificación de socios
+- Planes, suscripciones y facturas
+- Actividades, horarios e inscripciones
+- Login con permisos por rol
+- Reportes de ganancias, altas e inscripciones por mes
 
 ## Capas
 
@@ -9,12 +19,16 @@ Aplicación de escritorio en C# (.NET Framework 4.7.2, Windows Forms) y SQL Serv
 - `DAL`: acceso a datos
 - `Proyecto Gimnasio`: pantallas
 
-## Configurar la conexión
+## Cómo abrirlo
 
 1. En la carpeta `Proyecto Gimnasio`, copiá `connectionStrings.example.config` como `connectionStrings.config`.
 2. Completá el servidor, el usuario y la contraseña de tu SQL Server.
 3. Abrí `Proyecto Gimnasio.sln` en Visual Studio y compilá.
 
-Git ignora `connectionStrings.config`, así que no se sube al repositorio.
+El repositorio no incluye la base de datos, así que el proyecto compila pero necesita una base `Gimnasio` para funcionar.
 
-`BaseDeDatos/ScriptSeguridadYReportes.sql` se ejecuta sobre una base `Gimnasio` ya creada. El script que crea esa base no está en este repositorio.
+## Equipo
+
+- Facundo Tateossian
+- Damian Bacque
+- Tomas Romero
