@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Configuration;
 using System.Data;
 using System.Data.Common;
 using System.Data.SqlClient;
@@ -16,7 +17,7 @@ namespace DAL
         SqlCommand cmd;
         private Accesos() 
         {
-            cn = new SqlConnection(@"Server = TU_SERVIDOR; Database = Gimnasio; User Id = TU_USUARIO; Password = TU_CLAVE; TrustServerCertificate = True;");
+            cn = new SqlConnection(ConfigurationManager.ConnectionStrings["Gimnasio"].ConnectionString);
         }
 
         private static Accesos instancia;

@@ -15,3 +15,6 @@ packages/
 
 ## Otros
 *.log
+
+## Conexión a la base (datos privados)
+connectionStrings.config
